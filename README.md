@@ -1,0 +1,2 @@
+# goldrich.uk
+web pages
